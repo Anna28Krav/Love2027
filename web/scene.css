@@ -1,0 +1,266 @@
+@font-face{font-family:Calligraphy;src:url('assets/fonts/ar-calligraphy.woff?v=4') format('woff');font-weight:400;font-style:normal;font-display:swap}
+/* One continuous page, inside a matte-blue surround. */
+html{scroll-padding-top:75px}body{background:#e8edf1!important;background-image:none!important}body:before{display:none}main{position:relative;isolation:isolate;width:calc(100% - 44px);max-width:960px;margin:28px auto 0;border-radius:70px 70px 18px 18px;background:#c2d5e4 url('assets/silk-lace-continuous.svg') center top / 100% auto repeat-y scroll;box-shadow:0 15px 50px #30455e24;overflow:hidden}main>section{background:none!important;border:0;box-shadow:none}header{max-width:960px;left:50%;right:auto;transform:translateX(-50%);width:calc(100% - 44px);padding:24px 28px;pointer-events:none}header .round{width:42px;height:42px;opacity:.8;pointer-events:auto}.round{box-shadow:0 2px 5px #31425314,inset 0 1px 2px #fff8}footer{max-width:960px;width:calc(100% - 44px);margin:auto;background:none;border:0;color:#334353;padding-top:40px}footer>span,.names,.handwritten,.letter-sign{font-family:Calligraphy,cursive;font-weight:400;font-style:normal}footer>span{font-size:37px}
+/* The title, photo and names belong to one invitation, not to separate headings. */
+#home.hero{height:900px;min-height:0;padding:80px 0 0;text-align:center;position:relative;overflow:visible;z-index:5}.hero-stage{position:relative;width:430px;max-width:86%;margin:0 auto!important;transform-origin:top left;will-change:transform}.invitation-card{position:relative;background:#fcf6e9 url('assets/paper.svg') center/500px;border-radius:46px 46px 24px 24px;padding:25px 14px 20px;box-shadow:0 12px 27px #354b5c22,inset 0 0 0 1px #fff,inset 0 0 0 7px #c7cfce2b;isolation:isolate}.invitation-card:before{content:'';position:absolute;inset:9px;border:1px solid #acb9c066;border-radius:38px 38px 17px 17px;z-index:-1;pointer-events:none}.hero-heading{margin:0 12px 0;position:relative}.hero .hero-heading h1{font-family:Calligraphy,cursive;font-style:normal;font-size:57px;font-weight:400;letter-spacing:0;line-height:1.05;margin:0 0 8px;color:#6b263c}.hero .hero-heading h1 em{font-family:Calligraphy,cursive;font-style:normal;font-size:34px;letter-spacing:0;line-height:1.05;margin:0;display:block}.hero .main-portrait{width:95%;margin:10px auto 0;border:0;box-shadow:none;background:none;aspect-ratio:.8}.hero .names{font-family:Calligraphy,cursive;font-size:53px;line-height:1.25;letter-spacing:0;margin:0 0 1px;color:#6e233b;text-shadow:none}.hero .names span{font-family:Calligraphy,cursive;font-size:.75em;margin:0 6px}.photo-hint{background:#fcf8efad!important;font-family:Quiet,sans-serif;color:#5b5d62;font-size:13px!important;padding:5px 7px!important;border-radius:2px;line-height:1.3;max-width:95%;bottom:8px!important}.portrait-monogram{font-family:Calligraphy,cursive;font-size:78px;font-style:normal;letter-spacing:0;color:#6a263c77}.portrait-monogram span{font-family:Calligraphy,cursive;font-size:40px;padding:4px}.portrait-caption{display:none!important}.frame-shine{animation-duration:8s;opacity:.35}.real-frame{filter:drop-shadow(0 5px 5px #283a4e28)}
+/* The same two-column composition is retained on a phone. */
+#words.words-scene{padding:36px 32px 85px;min-height:0;position:relative;z-index:2}.words-layout{display:grid!important;grid-template-columns:42% 54%!important;gap:4%!important;max-width:none;margin:0;align-items:start}.left-column{min-width:0;position:relative;align-self:start}.portrait-landing{height:550px;width:100%;position:relative}.words-content{min-width:0;padding-top:14px!important}.words-content p{font-family:Editorial,Georgia,serif;font-size:23px;line-height:1.65;margin:0 0 24px;max-width:none}#typed{font-family:Editorial,Georgia,serif;font-size:23px;line-height:1.65;min-height:220px;color:#41444d;margin-bottom:0}.words-content .text-button{font-family:Quiet,sans-serif;font-size:14px;opacity:.65;margin:14px 0 23px}.words-content .handwritten{font-family:Calligraphy,cursive;font-size:35px;line-height:1.35;margin-top:20px;margin-bottom:30px}.turntable-wrap#music{position:relative;max-width:none;width:100%;margin:30px 0 0;opacity:0;transform:translate(-65%,40px) rotate(-10deg);transition:opacity 1.2s .25s,transform 1.8s var(--ease);scroll-margin-top:100px}.turntable-wrap#music.visible{opacity:1;transform:translate(0,0) rotate(-5deg)}#music .turntable{width:100%;margin:0}#music .music-caption{padding:0 4px;margin-top:8px;gap:5px;font-size:22px}#music .music-caption .round{flex-shrink:0;width:36px;height:36px;font-size:17px}.music-copy{margin-top:20px}.music-copy p{font-size:22px;line-height:1.65}.music-copy .secondary{font-family:Quiet,sans-serif;font-size:14px;line-height:1.6;opacity:.7}.track-list{gap:7px;margin:22px 0 16px}.track-list button{font-family:Quiet,sans-serif;font-size:14px;line-height:1.35}.voice-upload{font-family:Editorial,serif;font-size:19px;line-height:1.4;margin-top:25px}.ribbon-scene{padding:5px 24px 65px}.ribbon-art{margin-top:0}.memories,.letter-section,.together{padding-left:24px;padding-right:24px}.ribbon-scene h2,.memories h2,.letter-section h2,.together h2{font-family:Calligraphy,cursive;font-size:56px;letter-spacing:0;font-style:normal;line-height:1.12}.ribbon-scene h2 em,.memories h2 em,.letter-section h2 em,.together h2 em{font-family:Calligraphy,cursive;font-style:normal}.letter-section>.handwritten{font-family:Calligraphy;font-size:33px}.letter-paper h2{font-family:Calligraphy,cursive;font-style:normal;font-size:50px}.joining-photo{max-width:85%}
+/* Slow, separate stages: wax lift, doors, clouds, silver hearts, handwritten ink. */
+#gate{perspective:2000px;background:transparent;isolation:isolate}#gate:after{display:none}.gate-radiance{position:absolute;inset:0;background:radial-gradient(ellipse at center,#fffef1 0%,#fff9e9dd 10%,#e4f2ff44 45%,transparent 70%);opacity:0;z-index:0;pointer-events:none;transition:opacity 1.2s}.door{z-index:2;background-image:url('assets/gatepaper.webp')!important;background-size:200% 100%!important;background-repeat:no-repeat!important;border:0!important;backface-visibility:hidden;transition:transform 2.7s cubic-bezier(.25,.1,.17,1),filter 2.7s!important}.left-door{background-position:left center!important;box-shadow:inset -5px 0 12px #725e4915!important;transform-origin:0 50%}.right-door{background-position:right center!important;box-shadow:inset 5px 0 10px #725e4910!important;transform-origin:100% 50%}#seal{z-index:5;width:135px;height:135px;animation:sealBreath 4.5s ease-in-out infinite;transition:transform 1.6s cubic-bezier(.18,.5,.2,1),opacity 1.4s,filter 1.6s!important;filter:drop-shadow(0 6px 6px #60223733)}#seal img{display:block}.tap-cue{position:absolute;top:calc(50% + 63px);left:calc(50% - 120px);z-index:4;display:block;width:115px;height:105px;opacity:.46;pointer-events:none;transition:opacity .8s}.tap-cue>span{font-family:Calligraphy,cursive;font-size:42px;display:block;position:absolute;left:0;bottom:2px;color:#803b50;transform:rotate(6deg)}.tap-cue svg{width:74px;height:74px;position:absolute;left:36px;top:-12px;overflow:visible}.tap-cue path{fill:none;stroke:#804151;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}#gate.unsealing #seal{animation:none;transform:translate(22px,-45px) rotate(-17deg) rotateY(-24deg) scale(1.09);opacity:0;filter:drop-shadow(0 30px 20px #60223715)}#gate.unsealing .tap-cue{opacity:0}#gate.unsealing .gate-radiance{opacity:1}#gate.doors-open .left-door{transform:rotateY(-108deg);filter:brightness(1.12)}#gate.doors-open .right-door{transform:rotateY(108deg);filter:brightness(1.12)}#gate.doors-open .gate-radiance{animation:insideGlow 2.8s ease both}
+#loader{background:#a9c0d3!important;transition:background-color 1.5s,opacity .7s;opacity:1;z-index:90;overflow:hidden}.cloud{position:absolute;inset:0 auto auto 0;width:110%;height:110%;background:none!important;filter:drop-shadow(0 0 18px #fff8);opacity:0;z-index:2;animation:none!important;transition:transform 2.3s cubic-bezier(.2,.6,.2,1),opacity 1.2s;pointer-events:none}.cloud img{width:100%;height:100%;object-fit:cover}.cloud-left{left:-10%;top:-5%;transform:translateX(-100%) rotate(-9deg);translate:none!important}.cloud-right{left:0;top:3%;transform:translateX(100%) rotate(9deg) scaleX(-1);translate:none!important}#loader.clouding .cloud-left{transform:translateX(-25%) rotate(-9deg);opacity:1}#loader.clouding .cloud-right{transform:translateX(25%) rotate(9deg) scaleX(-1);opacity:1}.loading-center{z-index:3;opacity:0;transition:opacity .8s;transform:translateY(-8px)}#loader.linking .loading-center{opacity:1}#loader .real-hearts{width:158px!important;height:98px!important;position:relative;margin:0 auto 20px;animation:none!important;filter:drop-shadow(0 5px 5px #3a4c5e2b)}#loader .heart-half{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;animation:none!important;opacity:0;transition:transform 1.3s cubic-bezier(.18,.72,.21,1),opacity .8s}.left-half{clip-path:inset(0 47% 0 0)!important;transform:translate(-28px,8px) rotate(-16deg)}.right-half{clip-path:inset(0 0 0 53%)!important;transform:translate(28px,-8px) rotate(16deg)}#loader.linking .left-half,#loader.linking .right-half{opacity:1;transform:translate(0,0) rotate(0deg)}.ink-monogram{position:relative;width:220px;height:105px}.ink-monogram>svg{width:100%;height:100%;overflow:visible}.ink-stroke{stroke:#5c3b4d;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;fill:#5c3b4d;fill-opacity:0;opacity:0}.quill-tip{position:absolute;width:20px;height:48px;margin-left:0;margin-top:-43px;opacity:0;pointer-events:none;transform:rotate(16deg);filter:drop-shadow(0 1px 2px #26394b20)}.quill-tip svg{width:100%;height:100%;overflow:visible}.quill-tip path{fill:#f8f7f0;stroke:#959ba5;stroke-width:.7;stroke-linecap:round}#loader.finished{background-color:transparent!important;opacity:0;transition:background-color 1s,opacity 1s 1s}#loader.finished .cloud-left{transform:translateX(-115%) rotate(-13deg);opacity:.4}#loader.finished .cloud-right{transform:translateX(115%) rotate(13deg) scaleX(-1);opacity:.4}#loader.finished .loading-center{opacity:0;transition:opacity .8s}
+@keyframes sealBreath{50%{filter:drop-shadow(0 9px 10px #60223742)}}@keyframes insideGlow{0%{opacity:.4;filter:brightness(1)}45%{opacity:1;filter:brightness(1.6)}100%{opacity:0;filter:brightness(1)}}
+@media(max-width:700px){main{width:calc(100% - 24px);margin-top:12px;border-radius:42px 42px 12px 12px}header{width:calc(100% - 24px);padding:18px 15px}header .round{width:34px;height:34px;font-size:18px}.bars,.bars:before,.bars:after{width:15px}footer{width:calc(100% - 24px);padding:32px 20px}#home.hero{height:740px;padding:68px 0 0;min-height:0}.hero-stage{width:316px;max-width:88%;margin:0 auto!important}.invitation-card{border-radius:34px 34px 18px 18px;padding:20px 10px 17px;box-shadow:0 8px 19px #354b5c20,inset 0 0 0 1px #fff,inset 0 0 0 6px #c7cfce25}.invitation-card:before{inset:7px;border-radius:28px 28px 13px 13px}.hero .hero-heading{margin:0 6px}.hero .hero-heading h1{font-size:46px;line-height:1.05;margin:0 0 8px;max-width:none}.hero .hero-heading h1 em{font-size:27px;line-height:1.08;max-width:none;margin:0}.hero .main-portrait{width:95%;margin:8px auto 0}.hero .names{font-size:40px;line-height:1.3;margin:0}.hero .names span{font-size:30px}.portrait-monogram{font-size:65px}.portrait-monogram span{font-size:24px}#words.words-scene{padding:25px 12px 65px;min-height:0}.words-layout{display:grid!important;grid-template-columns:42% 54%!important;gap:4%!important}.words-content{padding-top:4px!important}.portrait-landing{width:100%;height:260px}.words-content p,#typed{font-size:17px!important;line-height:1.58!important;margin-bottom:20px;min-height:0;max-width:none;font-family:Editorial,Georgia,serif}#typed{min-height:245px}.words-content .text-button{font-size:13px;line-height:1.4;margin:8px 0 20px;max-width:100%;text-align:left}.words-content .handwritten{font-family:Calligraphy,cursive!important;font-size:25px!important;line-height:1.3!important;margin-top:24px;margin-bottom:25px}.turntable-wrap#music{width:112%;margin:18px -6% 0;max-width:none;transform:translate(-80%,20px) rotate(-12deg)}.turntable-wrap#music.visible{transform:translate(0,0) rotate(-6deg)}#music .turntable{width:100%;margin:0}#music .music-caption{font-family:Editorial;font-size:16px;line-height:1.2;padding:0 2px;margin-top:5px}#music .music-caption .round{width:28px;height:28px;font-size:13px}.music-copy{margin-top:15px}.music-copy p{font-size:17px!important}.music-copy .secondary{font-family:Quiet,sans-serif!important;font-size:14px!important;line-height:1.55!important}.track-list{display:grid;grid-template-columns:1fr;gap:7px;margin:19px 0 15px}.track-list button{font-size:14px;padding:8px 10px;text-align:center}.voice-upload{font-family:Editorial,serif;font-size:16px;margin-top:18px}.music-copy audio{min-width:0;width:100%}.ribbon-scene{padding:5px 16px 55px}.ribbon-art{width:110%;height:190px;max-width:none;margin-bottom:15px}.ribbon-scene h2,.memories h2,.letter-section h2,.together h2{font-family:Calligraphy,cursive;font-size:43px!important;line-height:1.2;letter-spacing:0}.ribbon-scene p,.memories>div>p,.letter-section p,.together p{font-size:20px}.memories,.letter-section,.together{padding-left:18px;padding-right:18px}.memories{padding-top:50px;padding-bottom:60px}.letter-section{padding-top:55px;padding-bottom:60px}.envelope{max-width:100%;aspect-ratio:1.3}.letter-section>.handwritten{font-size:29px}.letter-paper h2{font-size:46px}.together{padding-top:30px;padding-bottom:70px}#seal{width:124px;height:124px}.tap-cue{left:calc(50% - 105px);top:calc(50% + 55px);width:100px;height:95px}.tap-cue>span{font-size:39px}.tap-cue svg{width:63px;height:70px;left:35px;top:-10px}#loader .real-hearts{width:142px!important;height:88px!important;margin-bottom:17px}.ink-monogram{width:190px;height:92px}.quill-tip{width:16px;height:42px;margin-top:-38px}}
+@media(prefers-reduced-motion:reduce){.door,#seal,.cloud,.heart-half{transition-duration:.01ms!important}.ink-stroke{fill-opacity:1}.quill-tip{display:none}.turntable-wrap#music{opacity:1;transform:none}.real-bow{opacity:1;clip-path:none;transform:none}}
+.cloud img{mask-image:radial-gradient(ellipse at center,#000 20%,#000d 42%,transparent 72%);-webkit-mask-image:radial-gradient(ellipse at center,#000 20%,#000d 42%,transparent 72%)}
+/* A visible separation before the latch closes; each heart stays whole. */
+#loader .heart-half{clip-path:none!important;width:100px!important;height:98px!important;inset:auto!important;top:0!important}#loader .left-half{left:0!important;transform:translate(-40px,10px) rotate(-24deg)}#loader .right-half{left:59px!important;transform:translate(40px,-10px) rotate(24deg)}#loader.linking .left-half{transform:translate(0,0) rotate(-16deg)}#loader.linking .right-half{transform:translate(0,0) rotate(16deg)}
+@media(max-width:700px){#loader .heart-half{width:88px!important;height:87px!important}#loader .right-half{left:54px!important}}
+#loader .loading-center{opacity:1!important;transition:none!important}
+
+
+
+/* Four overlapping cloud banks; no cropped rectangular halves or central join. */
+#loader .cloud{inset:auto!important;left:50%!important;top:50%!important;width:135vmax!important;height:86vmax!important;max-width:none;opacity:0;translate:none!important;filter:drop-shadow(0 0 22px #fff7);transition:transform 2.8s cubic-bezier(.22,.65,.24,1),opacity 1.8s;transform:translate(calc(-50% + var(--from-x)),calc(-50% + var(--from-y))) rotate(var(--angle));z-index:2}
+#loader .cloud img{width:100%;height:100%;object-fit:contain;mask-image:radial-gradient(ellipse at center,#000 20%,#000e 48%,transparent 73%);-webkit-mask-image:radial-gradient(ellipse at center,#000 20%,#000e 48%,transparent 73%);animation:cloudBreathing 7s ease-in-out infinite alternate;animation-delay:var(--drift-delay)}
+#loader .cloud-left{--from-x:-110vw;--from-y:5vh;--to-x:-24vw;--to-y:8vh;--angle:-12deg;--drift-delay:-1s}
+#loader .cloud-right{--from-x:110vw;--from-y:-4vh;--to-x:24vw;--to-y:-3vh;--angle:15deg;--drift-delay:-3s}
+#loader .cloud-upper{--from-x:-15vw;--from-y:-115vh;--to-x:-12vw;--to-y:-27vh;--angle:7deg;--drift-delay:-5s}
+#loader .cloud-lower{--from-x:17vw;--from-y:115vh;--to-x:13vw;--to-y:29vh;--angle:-5deg;--drift-delay:-2s}
+#loader.clouding .cloud{opacity:.94;transform:translate(calc(-50% + var(--to-x)),calc(-50% + var(--to-y))) rotate(var(--angle))}
+#loader.finished .cloud{opacity:0;transform:translate(calc(-50% + var(--from-x)),calc(-50% + var(--from-y))) rotate(var(--angle));transition:transform 2.2s cubic-bezier(.4,0,.6,1),opacity 1.8s}
+@keyframes cloudBreathing{from{transform:translate(-1.8%,1%) scale(1)}to{transform:translate(1.8%,-1%) scale(1.045)}}
+/* A shaped silver invitation plaque; existing frame, lettering and photo stay intact. */
+.invitation-card{clip-path:url(#invitationSilhouette);border-radius:0!important;padding-top:42px;padding-bottom:35px;background:linear-gradient(112deg,#b7c4cf88 0%,#f9fbfce8 18%,#d7e0e7d9 35%,#f7fafce8 48%,#b7c4cfaa 66%,#edf3f8e8 82%,#bccbd7c9 100%),url('assets/paper.svg');box-shadow:inset 0 0 24px #fff9!important}
+.invitation-card:before{inset:3px;clip-path:url(#invitationSilhouette);border-radius:0!important;border:0!important;background:linear-gradient(108deg,#ffffffb0,#d4dee577 35%,#f8fbfdd9 54%,#d0dce7a0);box-shadow:inset 0 0 20px #ffffffb0}
+@media(max-width:700px){.invitation-card{padding-top:34px;padding-bottom:29px}}
+@media(prefers-reduced-motion:reduce){#loader .cloud,#loader .cloud img{animation:none!important;transition:none!important}}
+
+/* Brushed silver plaque with a fine polished metal rim. */
+.invitation-card{background:linear-gradient(118deg,#8f9eab 0%,#f9fcff 20%,#bcc9d4 38%,#f0f6fa 53%,#a7b6c3 72%,#edf5fa 87%,#99aab8 100%);box-shadow:inset 0 0 20px #f8fcff!important}
+.invitation-card:before{background:linear-gradient(116deg,#d3dde5ee 0%,#eef4f8ef 19%,#becbd6ee 37%,#e6eef5ed 53%,#b6c6d3e8 72%,#edf4f9f0 89%,#c5d2dcea 100%),url('assets/paper.svg');box-shadow:inset 0 0 16px #ffffff80}
+.plaque-outline{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-events:none;overflow:visible;filter:drop-shadow(0 1px 1px #3d4b5a44)}
+/* A real pull-out photo ribbon: only a polished slot and its heart tab at rest. */
+.memories{padding-top:72px;padding-bottom:80px;overflow:visible}
+.photo-machine#photoMachine{--pull:0px;width:278px;max-width:calc(100% - 38px);margin:0 auto;position:relative;padding-top:66px;filter:drop-shadow(0 9px 9px #34495a19)}
+.pull-invitation{position:absolute;left:-30px;right:-30px;top:-7px;margin:0;text-align:center;font:40px/1.2 Calligraphy,cursive!important;color:#6b263c;pointer-events:none}
+#photoMachine .machine-slot{position:absolute;inset:58px -13px auto;height:31px;border:0;border-radius:9px;background:linear-gradient(112deg,#6d7a88 0%,#fafcfe 13%,#abb8c5 27%,#ffffff 42%,#8593a2 60%,#d9e3ec 77%,#fcffff 87%,#8897a6 100%);box-shadow:0 5px 9px #233e5250,inset 0 1px 1px white,inset 0 -2px 2px #647282;z-index:5;overflow:hidden}
+#photoMachine .machine-slot>span{position:absolute;left:12px;right:12px;top:13px;height:5px;border-radius:4px;background:linear-gradient(#0f1b29,#354453 65%,#c4d2df);box-shadow:0 -1px 1px #6c7e8d,inset 0 1px 2px #000}
+#photoMachine .machine-slot:after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#fff9 48%,transparent 65%);transform:translateX(-130%);animation:slotGlint 8s ease-in-out infinite;pointer-events:none}
+#filmWindow{position:relative;height:var(--pull);overflow:hidden;margin:23px auto 0;width:100%;z-index:2;touch-action:none;cursor:grab;box-shadow:2px 8px 15px #26374722}
+#photoMachine .photo-strip{position:absolute;inset:auto 0 0;display:flex;flex-direction:column-reverse;gap:0;width:100%;padding:0;max-height:none!important;overflow:visible;transform:none;transition:none;box-shadow:none;background:#f9f5ec}
+.film-photo{flex:none;margin:0;padding:13px 13px 27px;background:#fbf8f0 url('assets/paper.svg');border-bottom:1px solid #d7d0c4;position:relative;user-select:none;-webkit-user-select:none;pointer-events:none}
+.film-photo:after{content:'';position:absolute;bottom:6px;left:13px;right:13px;border-bottom:1px dashed #c6c1b46b}
+.film-photo svg{display:block;width:100%;height:auto;background:#e1e4e7;box-shadow:0 0 0 1px #0000000c;pointer-events:none}
+#photoMachine #pullPhotos{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:43px;padding:0;margin:0;border:1px solid #a3afba;border-top:0;border-bottom:1px solid #8797a6;border-radius:0 0 12px 12px;background:linear-gradient(110deg,#b2bdc8,#f4f9fc 24%,#c4cfd8 46%,#e9f1f6 65%,#a9b6c2);box-shadow:0 5px 8px #263b4b27,inset 0 1px #fff,inset 0 -2px #edf4f8;z-index:3;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;overflow:hidden}
+#pullPhotos svg{width:27px;height:27px;fill:#c4cfd9;stroke:#7d8e9e;stroke-width:1.3;filter:drop-shadow(0 1px 0 white)}
+#pullPhotos:before{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#fff8 49%,transparent 62%);animation:slotGlint 8s ease-in-out infinite;pointer-events:none}
+#pullPhotos:focus-visible{outline:2px solid #681127;outline-offset:5px}
+#photoMachine.is-dragging #pullPhotos,#photoMachine.is-dragging #filmWindow{cursor:grabbing}
+.film-tools{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:16px;font:14px/1.4 Quiet,sans-serif;color:#526272}
+.film-tools[hidden]{display:none}.film-tools button{font:inherit;background:none;border:0;border-bottom:1px solid #52627255;padding:3px;color:inherit;cursor:pointer}
+@keyframes slotGlint{0%,60%{transform:translateX(-130%)}85%,100%{transform:translateX(130%)}}
+@media(max-width:700px){.photo-machine#photoMachine{width:242px;padding-top:62px}.pull-invitation{font-size:37px!important}.memories{padding-top:55px;padding-bottom:65px}#photoMachine .machine-slot{top:54px}.film-photo{padding:11px 11px 23px}#photoMachine #pullPhotos{height:39px}}
+@media(prefers-reduced-motion:reduce){#photoMachine .machine-slot:after,#pullPhotos:before{animation:none}}
+/* A sealed, layered envelope: wax, hinged triangular flap, paper, front pocket. */
+.letter-stage{--letter-lift:0px;position:relative;width:470px;max-width:100%;aspect-ratio:1;margin:-25px auto -10px;perspective:1300px;isolation:isolate;filter:drop-shadow(0 14px 15px #2e435d28)}
+.envelope-base,.envelope-pocket{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.envelope-base{z-index:1;clip-path:inset(45% 0 0);}
+.envelope-pocket{z-index:4;clip-path:polygon(8% 45%,49% 72%,92% 45%,95% 96%,5% 96%)}
+.paper-flap{position:absolute;left:8%;top:45%;width:84%;height:40%;z-index:5;transform-origin:50% 0;clip-path:polygon(0 0,100% 0,50% 69%);background:linear-gradient(155deg,#d5e3ee,#a8bfd2 48%,#c7d9e7),url('assets/paper.svg');box-shadow:inset 0 1px #f6fbff;transition:transform 1.65s cubic-bezier(.24,.5,.2,1);backface-visibility:visible}
+.paper-flap:after{content:'';position:absolute;inset:1px;background:linear-gradient(150deg,#d5e4ef,#a9c1d4 52%,#cedfea),url('assets/paper.svg');clip-path:polygon(0 0,100% 0,50% 68%)}
+.letter-seal#openLetter{position:absolute;left:39%;top:64%;width:22%;height:22%;padding:0;border:0;background:none;z-index:6;cursor:pointer;filter:drop-shadow(0 4px 5px #4a0f2433);transition:transform 1.1s,opacity .8s .25s}
+.letter-seal img{width:100%;height:100%;object-fit:contain}
+.letter-seal:focus-visible{outline:2px solid #6b263c;outline-offset:3px;border-radius:50%}
+.paper-preview{position:absolute;left:15%;top:47%;width:70%;height:44%;padding:18px 17px 24px;border:1px solid #ddd4c2;background:#fcf7eb url('assets/paper.svg');box-shadow:0 0 2px #746e6540,0 5px 12px #293f5024;text-align:left;display:block;overflow:hidden;z-index:3;opacity:0;transform:translateY(var(--letter-lift));transition:transform 1.3s cubic-bezier(.2,.65,.2,1),opacity .6s;touch-action:none;cursor:grab;color:#464148;user-select:none;-webkit-user-select:none}
+.preview-top{display:flex;align-items:start;justify-content:space-between;gap:10px;margin-bottom:13px}.preview-for{font:24px/1.15 Calligraphy,cursive;color:#6b263c}.preview-stamp{display:block;width:42px;height:53px;padding:3px;border:1px dotted #a0a8ad;background:#f0f3f6;rotate:4deg}.preview-stamp img{width:100%;height:100%;object-fit:cover;object-position:center 20%}.preview-title{display:block;font:31px/1.2 Calligraphy,cursive;color:#6b263c;margin-bottom:9px}.preview-copy{display:block;font:16px/1.5 Editorial,Georgia,serif}.preview-sign{display:block;margin-top:16px;font:27px/1.2 Calligraphy,cursive;color:#6b263c}
+.letter-stage.unsealing .letter-seal{transform:translate(35px,-55px) rotate(18deg);opacity:0;pointer-events:none}
+.letter-stage.flap-open .paper-flap{transform:rotateX(180deg);clip-path:polygon(0 0,100% 0,50% 100%);z-index:2}
+.letter-stage.show-paper .paper-preview{opacity:1;transform:translateY(calc(-1 * var(--letter-lift)))}
+.letter-stage.paper-dragging .paper-preview{transition:none;cursor:grabbing}
+.letter-action-hint{font:29px/1.3 Calligraphy,cursive!important;color:#6b263c;margin:0 auto!important}.letter-preview-actions{display:flex;flex-direction:column;align-items:center;gap:9px;margin:0 auto;max-width:380px;font:17px/1.5 Editorial,Georgia,serif;color:#4b5865}.letter-preview-actions[hidden]{display:none}.letter-preview-actions .text-button{font:19px/1.4 Editorial,Georgia,serif;margin:0;padding:3px 0;border-bottom:1px solid #6b263c55;color:#6b263c}
+#letterDialog{width:min(740px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border:1px solid #cbd5df;border-radius:8px;background:#fcf7eb;padding:0;overscroll-behavior:contain}#letterDialog::backdrop{background:#2235489e;backdrop-filter:blur(5px)}#letterDialog .dialog-close{position:sticky;top:9px;float:right;margin:9px 10px -50px 0;z-index:5;background:#f7f3e9e8;color:#6b263c;border:1px solid #b9c4cf;width:38px;height:38px;border-radius:50%}#letterDialog .letter-paper{padding-top:58px}#letterDialog .letter-paper p{font-size:21px;line-height:1.7}
+@media(max-width:700px){.letter-stage{width:420px;margin:-20px auto -5px}.paper-preview{padding:12px 12px 18px}.preview-for{font-size:20px}.preview-title{font-size:27px}.preview-copy{font-size:15px;line-height:1.4}.preview-stamp{width:34px;height:43px}.preview-top{margin-bottom:9px}.letter-action-hint{font-size:27px!important}#letterDialog .letter-paper p{font-size:19px;line-height:1.65}}
+@media(prefers-reduced-motion:reduce){.letter-stage *{transition-duration:.01ms!important}}
+/* Quieter page furniture, leaving the crafted objects and personal content. */
+header{display:none!important}.photo-hint,.portrait-caption,#filmCount,.letter-action-hint{display:none!important}
+/* Natural paper flap, larger folded letter instead of a short card. */
+.paper-flap,.paper-flap:after{background:none!important;box-shadow:none!important;clip-path:none!important}.paper-flap:after{display:none}.paper-flap svg{display:block;width:100%;height:100%;transform:scaleY(-1)}
+.paper-preview{height:76%;background:#fcf6e8 url('assets/paper.svg');border-color:#dfd3bd;box-shadow:inset 0 0 32px #b5a48b12,0 6px 12px #33455822}.preview-copy{line-height:1.65}.preview-sign{margin-top:23px}.letter-preview-actions{gap:12px;padding-top:6px}.letter-preview-actions .text-button{font-family:Calligraphy,cursive;font-size:30px;padding:2px 12px;border-bottom:1px solid #7c8d9d66}.letter-preview-actions #foldEnvelope{font-size:25px;opacity:.8}
+/* The photo paper starts exactly on the horizontal slit; the plate hides its edge. */
+.photo-machine#photoMachine{padding-top:97px;--slot-center:97px}.pull-invitation{top:0}
+#photoMachine .machine-slot{top:64px;left:-22px;right:-22px;height:62px;border:0;background:none;box-shadow:none;border-radius:0;overflow:visible;pointer-events:none}
+#photoMachine .machine-slot:after{display:none}.slot-raster{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 4px 4px #273b4b33)}
+#filmWindow{margin:0 auto;width:100%;box-shadow:none}
+#photoMachine #pullPhotos{width:100%;height:61px;background:none;border:0;border-radius:0;box-shadow:none;overflow:visible;z-index:3}
+#pullPhotos:before{display:none}#pullPhotos .tab-raster{display:block;width:100%;height:100%;fill:initial;stroke:none;filter:drop-shadow(0 4px 4px #33495b30)}
+.film-tools{justify-content:center;margin-top:18px}.film-tools #foldPhotos{font:26px/1.2 Calligraphy,cursive;border-bottom:1px solid #8e9ca877;padding:2px 10px;color:#6b263c}
+/* One curated vertical list under the record, with a distinct cover for each entry. */
+#music .music-caption{display:flex;align-items:center;justify-content:space-between;margin-top:17px;padding:0 6px;font-family:Calligraphy,cursive;font-size:29px;gap:8px}
+.lace-play{position:relative;flex:none;width:64px;height:64px;border:0;background:none;padding:0;cursor:default;filter:drop-shadow(0 3px 4px #33495b20)}.lace-play>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.lace-play>span{position:absolute;inset:0;display:flex;justify-content:center;align-items:center;padding-left:3px;font:17px Georgia;color:#6b263c}.lace-play:focus-visible{outline:1px solid #6b263c;border-radius:50%}
+.audio-list{display:flex;flex-direction:column;gap:0;margin:17px 0 0;border-top:1px solid #788b9d66}.audio-row{display:flex;width:100%;align-items:center;gap:11px;text-align:left;background:transparent;padding:13px 5px;border:0;border-bottom:1px solid #788b9d55;color:#354657;cursor:pointer;transition:background .3s}.audio-row.active{background:linear-gradient(90deg,#fcf6e252,transparent);color:#6b263c}.audio-cover{width:45px;height:45px;flex:none;overflow:hidden;border-radius:50%;border:2px solid #d7e0e7;box-shadow:0 2px 4px #2b435533}.audio-cover img{width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(1.55)}.audio-row:nth-child(2) .audio-cover{border-color:#b6c6d7}.audio-row:nth-child(3) .audio-cover{border-color:#decabf}.audio-row:nth-child(4) .audio-cover{border-color:#a9b3c2}.audio-row-text{display:flex;flex:1;flex-direction:column;gap:4px}.audio-row-text small{font:12px/1.2 Quiet,sans-serif;letter-spacing:.08em;color:#596a79}.audio-row-text>span{font:23px/1.2 Calligraphy,cursive}.audio-row-mark{font:17px Georgia;opacity:.6}.record .vinyl-center{background-image:var(--audio-cover,url('assets/memory-01.webp'));background-position:center 55%;background-size:cover;font-size:0;color:transparent;border:3px double #e5d7c0}.record .vinyl-center i{display:none}
+.kiss-photo{padding:0!important;background:none!important}.kiss-photo svg{width:100%;height:100%;display:block}
+/* Photographed keepsake box and ornamental heart key, with no vector stand-ins. */
+.gift-box#box{display:block;width:310px;max-width:85%;height:295px;margin:55px auto 28px;background:none;border:0;box-shadow:none;padding:0;position:relative;overflow:visible;transform:none;filter:drop-shadow(0 10px 10px #2e43522b)}
+.gift-box#box .raster-box{position:absolute;inset:0 auto auto 0;width:100%;height:245px;transform:none;transition:transform 1.4s ease;opacity:1;filter:none}
+.gift-box#box .raster-key{position:absolute;left:38%;top:35px;width:24%;height:135px;opacity:0;transform:translateY(80px) rotate(-18deg);transition:transform 1.5s cubic-bezier(.2,.7,.2,1),opacity .7s;z-index:3;filter:drop-shadow(0 5px 5px #26394b40)}
+.gift-box#box.open .raster-key{opacity:1;transform:translateY(-170px) rotate(12deg)}.gift-box#box.open .raster-box{transform:translateY(8px) rotate(-2deg)}.gift-box#box .box-label{position:absolute;inset:auto 0 0;font:30px/1.3 Calligraphy,cursive;color:#6b263c;pointer-events:none;text-shadow:0 1px #fff8}.gift-box:focus-visible{outline:1px solid #6b263c;outline-offset:6px}
+@media(max-width:700px){.photo-machine#photoMachine{padding-top:90px}#photoMachine .machine-slot{top:61px;height:54px;left:-18px;right:-18px}#photoMachine #pullPhotos{height:53px}#music .music-caption{font-size:22px;margin-top:12px;gap:4px}.lace-play{width:50px;height:50px}.lace-play>span{font-size:14px}.audio-list{margin-top:12px}.audio-row{gap:7px;padding:12px 2px}.audio-cover{width:33px;height:33px}.audio-row-text>span{font-size:20px}.audio-row-text small{font-size:12px}.audio-row-mark{display:none}.gift-box#box{width:270px;height:260px}.gift-box#box .raster-box{height:215px}.gift-box#box .box-label{font-size:27px}.gift-box#box .raster-key{height:120px}}
+/* Clip each sprite to its own photographed object; keep the lower paper inside the pocket. */
+.slot-raster,.tab-raster,.raster-key,.raster-box{overflow:hidden!important}
+.letter-stage{clip-path:inset(-100% -20% 6% -20%)}
+.gift-box#box.open .raster-key{transform:translateY(-100px) rotate(12deg)}
+/* The visible slit is an actual aperture in the photographed plate. */
+.photo-machine#photoMachine{padding-top:95px}#filmWindow{width:calc(100% - 16px)}#photoMachine #pullPhotos{width:calc(100% - 16px)}
+#photoMachine .machine-slot{z-index:5}.slot-raster{background:none}
+/* Complete photographed button, including its pearl centre, play inlay and tiny lace rim. */
+.lace-play{width:76px;height:76px;filter:drop-shadow(0 4px 4px #34495b28)}.lace-play>img{width:100%;height:100%;object-fit:contain}.lace-play>span{display:none}
+/* The lower edge remains hidden in the pocket at the maximum allowed pull. */
+.paper-preview{background:#fcf6e8 url('assets/letter-stationery.webp') center/100% 100% no-repeat;border:0;padding:24px 23px 30px;box-shadow:0 3px 7px #384a5b22}.preview-for{font-size:25px}.preview-top{padding-bottom:5px;margin-bottom:13px}.preview-title{font-size:32px}.preview-copy{font-size:17px;line-height:1.65}.preview-stamp{padding:3px;border:1px dashed #9d9a91;box-shadow:1px 2px 2px #6e625820}.preview-sign{font-size:30px;margin-top:19px}
+#letterDialog .letter-paper{background:#fcf6e8 url('assets/letter-stationery.webp') center/100% 100% no-repeat;padding-left:clamp(30px,7vw,65px);padding-right:clamp(30px,7vw,65px)}
+/* Independent photographed lid hinges back before the key launches from the velvet interior. */
+.gift-box#box{width:330px;height:330px;margin-top:90px;perspective:1100px;transform-style:preserve-3d;filter:drop-shadow(0 12px 13px #2e435222)}
+.gift-box#box .box-body-photo{position:absolute;left:0;top:65px;width:100%;height:221px;z-index:2;overflow:hidden;transform:none;opacity:1;filter:none}
+.gift-box#box .box-lid-photo{position:absolute;left:0;top:35px;width:100%;height:189px;z-index:5;overflow:hidden;transform-origin:50% 11%;transition:transform 1.7s cubic-bezier(.25,.6,.2,1),filter 1.7s;transform:rotateX(0deg);backface-visibility:visible;opacity:1;filter:none}
+.gift-box#box.open .box-lid-photo{transform:rotateX(118deg) translateZ(2px);z-index:1;filter:brightness(.9)}
+.gift-box#box .raster-key{left:39%;top:110px;width:22%;height:133px;z-index:3;opacity:0;transform:translateY(35px) scale(.3);transition:none}
+.gift-box#box.open .raster-key{animation:keyFromInside 1.75s .7s cubic-bezier(.2,.7,.2,1) both;transform:translateY(-155px) rotate(13deg) scale(1)}
+.gift-box#box .box-label{bottom:0;font-size:29px}
+@keyframes keyFromInside{0%{opacity:0;transform:translateY(35px) rotate(-20deg) scale(.3)}22%{opacity:1}72%{opacity:1;transform:translateY(-169px) rotate(18deg) scale(1.08)}100%{opacity:1;transform:translateY(-155px) rotate(13deg) scale(1)}}
+@media(max-width:700px){.photo-machine#photoMachine{padding-top:88px}.lace-play{width:58px;height:58px}.paper-preview{padding:17px 16px 23px}.preview-for{font-size:21px}.preview-title{font-size:28px}.preview-copy{font-size:15px;line-height:1.55}.preview-top{margin-bottom:10px}.preview-sign{font-size:26px}.gift-box#box{width:285px;height:292px}.gift-box#box .box-body-photo{top:58px;height:191px}.gift-box#box .box-lid-photo{top:32px;height:163px}.gift-box#box .raster-key{top:100px;height:118px}.gift-box#box .box-label{font-size:26px}}
+@media(prefers-reduced-motion:reduce){.gift-box#box .box-lid-photo{transition:none}.gift-box#box.open .raster-key{animation:none;opacity:1;transform:translateY(-155px)}}
+/* The ribbon bends over the lower lip, so its visible origin is the slit, not the plate's bottom. */
+#filmWindow{z-index:6}#photoMachine #pullPhotos{z-index:6}
+.paper-preview:focus-visible{outline:1px solid #9aabb9;outline-offset:3px}
+/* A small matte-blue button, separate from the compact record chooser. */
+.lace-play{width:45px;height:45px;filter:drop-shadow(0 2px 2px #34495b1a)}
+#music .music-caption{position:relative;gap:10px;transform:none;font-size:25px}
+.audio-toggle{flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:10px;border:0;border-bottom:1px solid #8c9ba966;padding:9px 2px;background:none;font:27px/1.25 Calligraphy,cursive;color:#4b5966;text-align:left;cursor:pointer}
+.audio-toggle i{flex:none;width:7px;height:7px;border-right:1px solid #627789;border-bottom:1px solid #627789;transform:rotate(45deg);transition:transform .25s;margin-right:5px;margin-top:-4px}.audio-toggle[aria-expanded=true] i{transform:rotate(225deg);margin-top:4px}
+#music{isolation:isolate}.audio-list{position:absolute;left:0;right:0;bottom:auto;top:100%;margin:6px 0 0;padding:5px 9px;z-index:20;background:#e8eff5f7;border:1px solid #b0becb;border-radius:8px;box-shadow:0 10px 25px #243d5633,inset 0 1px #fff;backdrop-filter:blur(8px)}.audio-list[hidden]{display:none!important}.audio-list .audio-row{padding:8px 2px;gap:9px}.audio-list .audio-row:last-child{border-bottom:0}.audio-list .audio-cover{width:30px;height:30px}.audio-list .audio-row-text{gap:2px}.audio-list .audio-row-text small{font-size:12px}.audio-list .audio-row-text>span{font-size:21px}
+/* Exact fit: 266px paper in a 266px aperture, no empty raster margins on the tab. */
+#filmWindow,#photoMachine #pullPhotos{width:calc(100% - 12px)}
+#photoMachine #pullPhotos{height:auto;aspect-ratio:1148/237;margin:-1px auto 0;line-height:0}
+#pullPhotos .tab-raster{height:auto;aspect-ratio:1148/237;overflow:hidden!important}
+.film-photo{padding-bottom:24px}.film-photo:last-child{border-top:0}
+/* A two-sided lid rotates away from the viewer about the actual rear hinge. */
+.gift-box#box .hinged-lid{position:absolute;display:block;left:0;top:35px;width:100%;height:189px;z-index:5;transform-style:preserve-3d;transform-origin:50% 16%;transform:rotateX(0deg);transition:transform 1.8s cubic-bezier(.22,.6,.2,1)}
+.gift-box#box .hinged-lid .box-lid-photo{position:absolute;inset:0;width:100%;height:100%;z-index:auto;transform:none!important;transform-origin:50% 50%;backface-visibility:hidden;transition:none;filter:none!important;overflow:hidden}
+.gift-box#box .hinged-lid .lid-inner-photo{position:absolute;inset:0;width:100%;height:100%;transform:rotateX(180deg);backface-visibility:hidden;overflow:hidden;filter:drop-shadow(0 1px 2px #283c4c20)}
+.gift-box#box.open .hinged-lid{transform:rotateX(-115deg);z-index:1}
+@media(max-width:700px){.lace-play{width:38px;height:38px}.audio-toggle{font-size:21px;padding:7px 0}.audio-toggle i{width:6px;height:6px}.audio-list{left:-3px;right:-18px;padding:3px 7px}.audio-list .audio-row{gap:6px;padding:7px 0}.audio-list .audio-row-text>span{font-size:19px}.audio-list .audio-cover{width:26px;height:26px}.gift-box#box .hinged-lid{top:32px;height:163px}}
+@media(prefers-reduced-motion:reduce){.gift-box#box .hinged-lid{transition:none}}
+/* Full personal message, with quiet paragraph reveals and a companion portrait. */
+.message-content .message-opening#typed{font-family:Editorial,Georgia,serif;font-weight:600;color:#6b263c;min-height:0;font-size:27px;line-height:1.5;margin-bottom:24px}
+.message-body .message-paragraph{font-family:Editorial,Georgia,serif;font-size:23px;line-height:1.7;margin:0 0 30px;overflow-wrap:break-word;hyphens:auto;text-align:left}
+.message-body .message-paragraph:last-child{color:#6b263c;font-style:italic;margin-bottom:0}
+#words .left-column{position:sticky;top:min(22px,calc(100svh - var(--companion-height,1100px) - 24px));align-self:start}
+#words.words-scene{padding-bottom:110px}
+@media(max-width:700px){.message-content .message-opening#typed{font-size:21px!important;line-height:1.5!important;margin-bottom:23px;min-height:0}.message-body .message-paragraph{font-size:18px!important;line-height:1.65!important;margin-bottom:25px!important}#words .left-column{top:min(18px,calc(100svh - var(--companion-height,650px) - 20px))}}
+/* The message reads like a continuous letterpress article around the keepsakes. */
+#words .words-layout{display:flow-root!important;position:relative;max-height:none;overflow:hidden}
+#words .left-column{float:left;position:relative;top:auto;width:42%;margin:0 4% 24px 0;shape-outside:margin-box}
+#words .words-content,#words .message-body{display:contents}
+#words .message-opening#typed{font-size:26px;line-height:1.4;min-height:0;margin:8px 0 14px;font-weight:600;text-align:left;text-indent:0}
+#words .message-paragraph{font:23px/1.55 Editorial,Georgia,serif!important;margin:0!important;text-indent:1.3em;text-align:justify;hyphens:auto;overflow-wrap:break-word;color:#3c4650!important;opacity:1;transform:none}
+#words .message-paragraph:last-child{font-style:normal}
+#words #showText{display:none}
+#words .audio-list{position:relative;inset:auto;margin:8px 0 0;box-shadow:0 4px 12px #243d5615;backdrop-filter:none;background:#e6eef2bb;padding:5px 8px}
+#words .audio-cover{border:0;background:none;box-shadow:none;overflow:visible}
+#words .audio-cover img{transform:none;object-fit:contain}
+#record>*{display:none!important}
+.lace-play{cursor:pointer;width:45px;height:45px;border-radius:50%;background:none;overflow:visible}
+.lace-play img{object-fit:contain}
+.lace-play[aria-pressed=true] img{filter:brightness(.93)}
+.lace-play[aria-pressed=true]:after{content:'Ⅱ';position:absolute;inset:25%;display:grid;place-items:center;color:#304f68;font:22px/1 Georgia;background:#b7d0df;border-radius:50%}
+.message-actions{display:flex;justify-content:center;margin:20px 0 0;clear:both}
+.message-actions .text-button{font:29px/1.3 Calligraphy,cursive;color:#6b263c;border:0;border-bottom:1px solid #6b263c55;background:none;padding:5px 12px;cursor:pointer}
+.message-actions [hidden]{display:none}
+#words.message-collapsed .words-layout{max-height:var(--article-peek)}
+#words.message-collapsed .words-layout:after{content:'';position:absolute;inset:auto 0 0;height:35px;pointer-events:none;background:linear-gradient(transparent,#c0d4e1b0)}
+/* One paper, one inscription, the same photograph in the envelope and while reading. */
+.paper-preview{padding:26px 24px 35px;text-align:left}
+.preview-stamp{flex:none;width:49px;height:61px;rotate:5deg;background:#f4efe5;border:2px dotted #b9b5a7;padding:3px}
+.preview-stamp svg{display:block;width:100%;height:100%}
+.preview-for{font:27px/1.12 Calligraphy,cursive;color:#6b263c}
+.preview-title{font:35px/1.2 Calligraphy,cursive;margin:12px 0 12px}
+.preview-copy{font:18px/1.5 Editorial,Georgia,serif;text-align:justify;text-indent:1.2em}
+#letterDialog{position:fixed;width:min(830px,calc(100vw - 20px));max-height:calc(100dvh - 20px);border-radius:4px;border:1px solid #d5ccbd;scrollbar-width:thin;scrollbar-color:#b5afa2 #f7f2e7}
+#letterDialog .letter-paper{padding:50px clamp(25px,6vw,65px) 65px;background-size:100% 1050px;background-repeat:repeat-y}
+#letterDialog .preview-top{margin:0 0 30px;padding-right:12px}
+#letterDialog .preview-for{font-size:40px}
+#letterDialog .preview-stamp{width:72px;height:90px}
+#letterDialog .letter-paper h2{font:52px/1.15 Calligraphy,cursive;text-align:left;margin:0 0 24px}
+#letterDialog .letter-paper p{font:22px/1.55 Editorial,Georgia,serif;text-align:justify;text-indent:1.3em;margin:0;hyphens:auto;overflow-wrap:break-word}
+#letterDialog .letter-sign{font:43px/1.2 Calligraphy,cursive;text-align:right;margin-top:30px}
+#letterDialog .dialog-close{position:sticky;top:10px;float:right;display:grid;place-items:center;width:30px;height:30px;margin:10px 10px -40px 0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;color:#6b263c;font:30px/1 Georgia;cursor:pointer}
+/* The rear edge stays on its hinge; the body never turns. */
+.gift-box#box .box-body-photo{transform:none!important}
+.gift-box#box .hinged-lid{top:80px;transform-origin:50% 0;transition:transform 2s cubic-bezier(.24,.65,.25,1);z-index:5}
+.gift-box#box.open .hinged-lid{transform:rotateX(112deg);z-index:1}
+.gift-box#box .hinged-lid .lid-inner-photo{filter:none;transform:rotateX(180deg)}
+.joining-photo{isolation:isolate;border:7px solid #f7f2e7;box-shadow:0 0 0 1px #a9b9c6,0 8px 25px #344d6129;border-radius:3px}
+.joining-photo .join-panel{background:#b6cedd url('assets/silk.webp') center/cover;box-shadow:inset 0 0 30px #42637b30;transition:transform 2.4s cubic-bezier(.2,.7,.2,1);font-size:0;border:0}
+.joining-photo .jp-left{border-right:1px solid #e5e9e7}.joining-photo .jp-right{border-left:1px solid #e5e9e7}
+.curtain-heart{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:57px Georgia;color:#e9eef1;text-shadow:0 2px 2px #657c8e,0 -1px #fff;z-index:4;pointer-events:none}
+#joined.joining .curtain-heart{animation:heartCurtain 2.2s both}
+#joined:not(.joining) .curtain-heart{display:none}
+@keyframes heartCurtain{0%,15%{opacity:1;transform:translate(-50%,-50%) scale(1)}65%,100%{opacity:0;transform:translate(-50%,-65%) scale(1.3)}}
+.answer-buttons{display:flex!important;flex-direction:row!important;justify-content:center;gap:12px;align-items:stretch}
+.answer-buttons button{flex:1;max-width:230px;min-width:0;white-space:normal}
+@media(max-width:700px){#words .message-opening#typed{font-size:20px!important;line-height:1.4!important;margin:4px 0 12px}#words .message-paragraph{font-size:18px!important;line-height:1.5!important;margin:0!important;text-indent:1em}#words .left-column{margin-bottom:18px}#words #music{width:100%;margin-left:0;margin-right:0}#words .audio-list{left:auto;right:auto;width:100%;box-sizing:border-box}.audio-list .audio-row-text>span{font-size:18px}.audio-list .audio-cover{width:24px;height:24px}.audio-list .audio-row-text small{font-size:11px}.lace-play{width:38px;height:38px}.message-actions .text-button{font-size:26px}.paper-preview{padding:20px 18px 30px}.preview-title{font-size:28px}.preview-for{font-size:23px}.preview-copy{font-size:16px;line-height:1.5}.preview-stamp{width:35px;height:46px}#letterDialog .letter-paper{padding-top:45px;padding-bottom:45px}#letterDialog .preview-for{font-size:31px}#letterDialog .preview-stamp{width:50px;height:65px}#letterDialog .letter-paper h2{font-size:40px}#letterDialog .letter-paper p{font-size:19px;line-height:1.5}#letterDialog .letter-sign{font-size:35px}.answer-buttons{gap:9px}.answer-buttons button{font-size:14px;padding:13px 9px}.gift-box#box .hinged-lid{top:70px}}
+#words .audio-cover{background-repeat:no-repeat;border-radius:50%;overflow:hidden}
+#words.words-scene{padding-left:60px;padding-right:60px}
+#letterDialog .letter-paper{background:#fcf6e8 url('assets/paper.svg') center/500px;outline:1px solid #bcb3a377;outline-offset:-22px;box-shadow:inset 0 0 65px #b6a78d22}
+#letterDialog .preview-top{border-bottom:1px solid #b9a88b44;padding-bottom:22px}
+#letterDialog .letter-paper:after{content:'♡';display:block;text-align:center;color:#9e8a73;font:25px Georgia;margin-top:35px}
+@media(max-width:700px){#words.words-scene{padding-left:28px;padding-right:28px}#letterDialog .letter-paper{outline-offset:-12px}}
+
+/* A small cherry-metal pair signs the letter beside her words. */
+#letterDialog .letter-sign{display:flex;justify-content:flex-end;align-items:center;gap:13px}
+.signature-carabiners{display:block;width:76px;height:44px;object-fit:contain;flex:none;filter:drop-shadow(0 2px 2px #6b263c1a)}
+#letterDialog .letter-paper:after{display:none}
+@media(max-width:700px){#letterDialog .letter-sign{gap:10px}.signature-carabiners{width:61px;height:36px}}
+/* A single rear hinge: the photographed outside lifts, then its velvet inside faces us.
+   Project the lid around that fixed edge without intersecting 3D SVG planes. */
+.gift-box#box{perspective:none;transform-style:flat;filter:none;isolation:isolate}
+.gift-box#box .box-body-photo{z-index:2;filter:drop-shadow(0 10px 10px #2e435222);clip-path:inset(7% 0 0);transition:clip-path .01s .95s}
+.gift-box#box.open .box-body-photo{clip-path:inset(0)}
+.gift-box#box .hinged-lid{top:65px;height:189px;transform-origin:50% 0;transform:scaleY(1);transform-style:flat;z-index:4!important;transition:none;will-change:transform}
+.gift-box#box .hinged-lid .box-lid-photo{backface-visibility:visible;opacity:1;transform:none!important}
+.gift-box#box .hinged-lid .lid-inner-photo{backface-visibility:visible;opacity:0;transform:scaleY(-1)!important;filter:none}
+.gift-box#box.open .hinged-lid{transform:scaleY(-.64);animation:keepsakeLidLift 1.9s cubic-bezier(.35,0,.25,1) both}
+.gift-box#box.open .hinged-lid .box-lid-photo{animation:keepsakeOutside 1.9s linear both}
+.gift-box#box.open .hinged-lid .lid-inner-photo{animation:keepsakeInside 1.9s linear both}
+.gift-box#box.open .raster-key{animation:keyFromInside 1.75s 2.1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes keepsakeLidLift{0%{transform:scaleY(1)}50%{transform:scaleY(.015)}100%{transform:scaleY(-.64)}}
+@keyframes keepsakeOutside{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes keepsakeInside{0%,49%{opacity:0}50%,100%{opacity:1}}
+@media(max-width:700px){.gift-box#box .hinged-lid{top:58px;height:163px}}
+@media(prefers-reduced-motion:reduce){.gift-box#box.open .hinged-lid,.gift-box#box.open .hinged-lid .box-lid-photo,.gift-box#box.open .hinged-lid .lid-inner-photo{animation-duration:.01ms}.gift-box#box.open .raster-key{animation:none;opacity:1;transform:translateY(-155px)}}
+.audio-row[hidden],.audio-status[hidden]{display:none!important}
+#storyAudio{display:none}
+.audio-status{font:14px/1.45 Quiet,sans-serif;color:#596e7c;margin:12px 5px 0;text-align:left}
+.lace-play[aria-disabled=true]{opacity:.55;cursor:default}
+/* The open velvet face meets the photographed rear hinge; the key passes in front. */
+.gift-box#box{height:346px;margin-top:70px}
+.gift-box#box .hinged-lid{top:72px}
+.gift-box#box .raster-key{z-index:7}
+.gift-box#box .box-label{bottom:0}
+.preview-stamp img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 24%}
+.answer-buttons button[aria-pressed=true]{box-shadow:inset 0 0 0 1px #f6e5e199,0 0 0 2px #7b344d44}
+@media(max-width:700px){.gift-box#box{height:308px;margin-top:60px}.gift-box#box .hinged-lid{top:64px}}
+/* Align the upper rear rim with the velvet lid's lower edge. */
+.gift-box#box .box-body-photo{top:57px}
+@media(max-width:700px){.gift-box#box .box-body-photo{top:51px}}
+.ribbon-scene h2{max-width:760px;margin:0 auto 24px}
+.ribbon-scene h2 em{font-size:44px;line-height:1.18;display:block;margin-top:6px}
+.ribbon-scene .reveal>p{max-width:680px;margin:0 auto;font-size:23px;line-height:1.55}
+@media(max-width:700px){.ribbon-scene h2 em{font-size:32px!important;line-height:1.23!important}.ribbon-scene .reveal>p{font-size:20px;line-height:1.5}}
+
+/* A fine outline heart stays visible when the answer changes. */
+#yes::after{content:"♡";display:inline-block;margin-left:.4em;font-family:Georgia,serif;font-size:1.35em;line-height:.7;vertical-align:-.06em;font-weight:400}
+
+/* Keep the closing copy inside the lace, with natural wrapping. */
+.ribbon-scene .reveal>p,.together>p{box-sizing:border-box;width:100%;max-width:640px;margin-left:auto;margin-right:auto;padding-inline:14px;text-wrap:pretty;overflow-wrap:break-word}
+@media(max-width:700px){.ribbon-scene .reveal>p,.together>p{padding-inline:12px;font-size:20px;line-height:1.5}}
+
