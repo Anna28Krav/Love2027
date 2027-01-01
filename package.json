@@ -1,0 +1,17 @@
+{
+  "name": "love-2027",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check-assets.mjs",
+    "pretest": "node scripts/sync-pages.mjs"
+  },
+  "version": "1.0.0",
+  "description": "Личное пространство Ани и Ромы — наш 2027",
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
