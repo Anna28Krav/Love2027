@@ -1,0 +1,25 @@
+{
+  "basePath": "assets/year/",
+  "assets": {
+    "snow": {"file":"snow.webp","width":1254,"height":1254,"alpha":false},
+    "snowFrame": {"file":"snow-frame.webp","width":1024,"height":1536,"alpha":false},
+    "familyGlobe": {"file":"family-globe.webp","width":1147,"height":1372,"alpha":true},
+    "tree": {"file":"tree.webp","width":1024,"height":1536,"alpha":true},
+    "toyChest": {"file":"toy-chest.webp","width":1448,"height":1086,"alpha":true},
+    "toys16": {"file":"toys-16.webp","width":1269,"height":1239,"alpha":true,"grid":{"columns":4,"rows":4},"names":["Поезд","Золотой ключ","Солнышко","Фотоаппарат","Собачка","Волк","Летучая мышь","Мишка","Варежка","Месяц","Какао","Книжка","Чемодан","Снежинка","Сердце","Ёлочка"]},
+    "toys9": {"file":"toys-9.webp","width":1312,"height":1199,"alpha":true,"grid":{"columns":3,"rows":3},"names":["Вишнёвый шар","Голубой шар","Звезда","Домик","Бант","Колокольчик","Подарок","Спички","Блюдце"]},
+    "boxParts": {"file":"box-parts.webp","width":2172,"height":724,"alpha":true,"sprites":{"body":[0,135,1000,505],"lid":[1100,140,1072,500]}}
+  },
+  "existingChapterObjects": {
+    "file":"assets/chapter-objects.webp","width":1222,"height":1287,
+    "sprites": {
+      "diaryAnya":[20,94,296,465],
+      "diaryRoma":[317,94,299,465],
+      "wishGlobe":[690,10,465,597],
+      "cabinet":[5,607,615,680],
+      "envelope":[605,637,617,610]
+    },
+    "cabinetDoorGridInWholeImage":{"x":74,"y":751,"width":489,"height":436,"columns":4,"rows":3}
+  },
+  "usage": "For a raster sprite use an SVG with the selected viewBox and an <image href=... width=sourceWidth height=sourceHeight/>. For toy index n, viewBox is [(n%columns)*width/columns, floor(n/columns)*height/rows, width/columns, height/rows]. Do not expose this mapping in the product UI."
+}
