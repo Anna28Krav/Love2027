@@ -1,0 +1,11 @@
+import './sync-pages.mjs';
+import {cp,mkdir,readFile,rm,writeFile} from 'node:fs/promises';
+await rm('dist',{recursive:true,force:true});
+await mkdir('dist/server',{recursive:true});
+await cp('web','dist/client',{recursive:true});
+await cp('worker','dist/server',{recursive:true});
+await cp('drizzle','dist/drizzle',{recursive:true});
+await mkdir('dist/.openai',{recursive:true});
+await cp('.openai/hosting.json','dist/.openai/hosting.json');
+await writeFile('dist/server/wrangler.json',JSON.stringify({name:'anya-roma',main:'index.js',compatibility_date:'2026-05-15',assets:{directory:'../client',binding:'ASSETS',run_worker_first:true},d1_databases:[{binding:'DB',database_name:'anya-roma',database_id:'00000000-0000-4000-8000-000000000000'}],r2_buckets:[{binding:'BUCKET',bucket_name:'anya-roma-files'}]},null,2));
+console.log('Built static chapters and authenticated storage API.');
